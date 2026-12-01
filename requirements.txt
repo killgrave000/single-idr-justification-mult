@@ -1,0 +1,9 @@
+streamlit>=1.37
+pdfplumber
+google-genai
+python-docx
+easyocr
+pypdfium2
+Pillow
+huggingface-hub>=0.25.2
+reportlab
